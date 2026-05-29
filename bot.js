@@ -12,7 +12,7 @@ app.listen(process.env.PORT || 8000, () => {
 const GAME_URL = "https://vucthamlangquen.onrender.com"; 
 
 // Tên 3 hiệp sĩ ảo sẽ đứng canh server cho bạn
-const fakePlayers = ["Bot_Hoang", "Bot_Aries", "Bot_Shadow"];
+const fakePlayers = ["canhbinhdz", "Captain", "mama"];
 
 function connectPlayer(username, delay) {
     setTimeout(() => {
